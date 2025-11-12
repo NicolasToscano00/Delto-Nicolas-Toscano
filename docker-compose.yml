@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  telegram-bot:
+    build: .
+    container_name: telegram-bot
+    env_file:
+      - .env
+    volumes:
+      - ./sample_data:/app/sample_data
+    restart: unless-stopped

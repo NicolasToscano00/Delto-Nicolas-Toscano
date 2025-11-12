@@ -1,0 +1,22 @@
+{
+  "users": {
+    "8561622745": {
+      "user_id": "8561622745",
+      "name": null,
+      "pin": "1234",
+      "balance": 0.0,
+      "profile": "standard",
+      "interactions": 0,
+      "movements": [
+        
+      ],
+      "loans": [
+      
+      ],
+      "auth": {
+        "attempts": 0,
+        "blocked_until": null
+      }
+    }
+  }
+}
